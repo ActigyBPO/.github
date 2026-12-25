@@ -4,6 +4,17 @@
 
 Our European teams work in your systems under a dedicated team lead. We agree on service levels, independent quality checks and escalation rules before launch. We can arrange 24/7 coverage.
 
+## Calculators and public datasets
+
+Each Actigy BPO repository includes an offline calculator, a CSV with source links, automated tests and citation metadata. Use the linked studies to check the assumptions behind each result.
+
+| GitHub repository | What you can calculate | Data and methodology |
+| --- | --- | --- |
+| [AML and KYC backlog](https://github.com/ActigyBPO/aml-kyc-backlog-calculator) | Reconcile transfers and find the daily pace needed to clear a backlog. | [13 observations across 8 institutions](https://actigy.com/resources/aml-alert-backlog-tracker/) |
+| [Medical billing workload](https://github.com/ActigyBPO/medical-billing-workload-calculator) | Compare staff hours by channel and account for exceptions. | [8 billing tasks from the 2024 CAQH Index](https://actigy.com/resources/medical-billing-time-per-transaction/) |
+| [Month-end close calendar](https://github.com/ActigyBPO/month-end-close-calendar) | Find shared business days for US teams and colleagues in England and Wales. | [12 close dates for 2027](https://actigy.com/resources/month-end-close-calendar-us-england-wales/) |
+| [Insurance filing workload](https://github.com/ActigyBPO/insurance-filing-workload-calculator) | Estimate intake and rework hours separately from premium changes. | [10 insurance lines in 15 US states](https://actigy.com/resources/surplus-lines-filings-by-line/) |
+
 ## KYC and AML outsourcing
 
 Banks, fintechs and payment providers use Actigy BPO for [KYC outsourcing](https://actigy.com/services/kyc-outsourcing/) to verify new customers and clear onboarding backlogs. For [merchant onboarding and KYB checks](https://actigy.com/services/merchant-onboarding-outsourcing/), analysts verify company records and identify beneficial owners.
@@ -44,10 +55,5 @@ Our [insurance claims processing team](https://actigy.com/services/insurance-cla
 - [Multilingual customer support](https://actigy.com/services/customer-support-outsourcing/) for orders, billing and subscriptions by chat, email and phone.
 - [L1 and L2 technical support](https://actigy.com/services/technical-support-outsourcing/) for troubleshooting, bug reproduction and escalation to engineering.
 - [Human-in-the-loop AI review](https://actigy.com/services/human-in-the-loop-outsourcing/) to verify model outputs against source records and escalate exceptions.
-
-## Public data and tools
-
-- The [AML and KYC backlog tracker](https://actigy.com/resources/aml-alert-backlog-tracker/) separates alerts, cases and customers in historical records from eight institutions.
-- The [medical billing workload calculator](https://actigy.com/resources/medical-billing-time-per-transaction/) estimates staff hours by processing method and exports the results as a CSV.
 
 [Contact Actigy BPO](https://actigy.com/contact/) with your monthly volume, backlog and coverage hours for a staffing estimate.
